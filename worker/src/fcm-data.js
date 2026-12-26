@@ -1,1 +1,1 @@
-export default {"mtalk.google.com":{"A":["192.179.30.188"],"AAAA":["2607:f8b0:400e:c07::bc"]}};
+export default {"mtalk.google.com":{"A":["142.250.141.188"],"AAAA":["2607:f8b0:4004:c21::bc"]}};
